@@ -8,6 +8,8 @@ Chatbot hỏi đáp cho tân sinh viên, **chỉ trả lời từ tài liệu h�
 
 **Video demo dự phòng:** [docs/Video-demo.mp4](docs/Video-demo.mp4)
 
+**Hồ sơ điện tử cá nhân:** https://liuguanyi36.github.io/tro-ly-tan-sinh-vien-cntt/ca-nhan/
+
 ## Thành viên
 
 | Họ và tên | MSSV | Vai trò | Hướng nghề (PLP) |
