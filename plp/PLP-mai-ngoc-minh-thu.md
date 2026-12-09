@@ -1,22 +1,21 @@
 # PLP 4 năm – Mai Ngọc Minh Thư
 
-- **MSSV:** …………  ·  **Lớp:** …………
-- **Trụ cột năng lực:** Trí tuệ nhân tạo và khoa học dữ liệu *(nhóm đề xuất – tự xác nhận hoặc sửa)*
-- **Mục tiêu khi tốt nghiệp:** Junior Data/AI Engineer
+- **MSSV:** 126000577  ·  **Lớp:** 26CT112
+- **Định hướng:** Lập trình game (Unity), hướng Nhật Bản
+- **Mục tiêu năm 4:** 2–3 tựa game hoàn chỉnh đăng tải công khai; sẵn sàng đi làm hoặc học tiếp tại Nhật
 
-| Năm | Học tập | Chuyên môn & chứng chỉ | Ngoại ngữ | Ngoại khóa & dự án | PLO |
+*Nội dung do Thư tự lập (tệp Excel "Lộ trình học tập và phát triển ngành lập trình game (4 năm)"). Cột "Tại LHU" do nhóm bổ sung. Tệp gốc ghi "MOS World" – nhóm hiểu là MOS Word (MO-110), Thư xác nhận lại.*
+
+| Năm | Mục tiêu | Nội dung phát triển | Sản phẩm / kết quả | Chứng chỉ / ngoại ngữ | Tại LHU |
 |---|---|---|---|---|---|
-| 1 | Điểm TB ≥ 3,0; Toán rời rạc, Xác suất thống kê đạt B+ | PCEP-30-03 | TOEIC ≥ 450 | Vào 1 CLB; khóa Kaggle Learn (Python, Pandas); phụ trách bộ dữ liệu kiểm thử đồ án | PLO1, PLO4 |
-| 2 | Điểm TB ≥ 3,2; Cơ sở dữ liệu, Cấu trúc dữ liệu đạt A | PCAP (phiên bản PCAP-31-0x hiện hành); Oracle 1Z0-071; AI-901 | TOEIC ≥ 550 | 2 notebook phân tích dữ liệu công khai trên GitHub; 1 cuộc thi Kaggle | PLO1, PLO4 |
-| 3 | Chuyên sâu học máy; đồ án có mô hình được đánh giá bằng số liệu | AWS AI Practitioner AIF-C01; AWS ML Engineer – Associate MLA-C02 | TOEIC ≥ 650 hoặc IELTS 5.5 | Thực tập Data/AI; NCKH: đánh giá ảo giác của LLM trên câu hỏi tiếng Việt | PLO2, PLO4 |
-| 4 | Khóa luận về học máy/NLP tiếng Việt | Duy trì chứng chỉ; (tùy chọn) bài báo hội nghị sinh viên | IELTS 6.0 | Portfolio dữ liệu; phỏng vấn vị trí Data/AI | PLO3, PLO5 |
+| 1 | Nền tảng | Làm quen Unity và các ngôn ngữ lập trình cơ bản; bắt đầu dùng GitHub | Game console đơn giản bằng C++ thuần, không dùng engine | MOS Word (MO-110); JLPT N5 | Học tiếng Nhật tại Trường; JLPT thi tháng 7 và 12 |
+| 2 | Làm quen engine | OOP, Unity 2D/3D, âm thanh và vật lý game; tiếng Anh chuyên ngành | Clone game kinh điển (Flappy Bird, Mario, Space Shooter) | Unity Certified User: Programmer; JLPT N4 | Tìm hiểu chương trình Kỹ sư Việt–Nhật ngành CNTT |
+| 3 | Chuyên sâu, tối ưu hóa | Đồ họa máy tính; xác định thế mạnh | 1 dự án game 2D/3D hoàn chỉnh; đi thực tập | Unity Certified Associate: Game Developer; learning path Epic (huy hiệu); JLPT N3 | Thực tập tại Nhật (khoảng 100 SV LHU/năm) |
+| 4 | Hoàn thiện, sẵn sàng đi làm/xuất cảnh | Kiến trúc hệ thống lớn; khóa luận; tìm hiểu học chuyển tiếp/du học tại Nhật | 2–3 tựa game trên itch.io, Steam, Google Play | FE – Kỹ sư CNTT cơ bản (ITPEC); JLPT N2 | Japan Job Fair của Trường; khóa luận đạt SO1–SO5 |
 
-## Theo dõi cuối mỗi học kỳ
+## Cần hỏi Khoa
 
-Kiểm tra → Đối chiếu → Điều chỉnh. Ghi lại ở đây, mỗi lần một dòng.
+- Giáo trình nêu chuẩn tiếng Anh (TOEIC từ 400). JLPT có được dùng cho chuẩn đầu ra ngoại ngữ không, hay vẫn phải thi TOEIC?
+- Điều kiện vào chương trình Kỹ sư Việt–Nhật và học chuyển tiếp sang Nhật.
 
-| Học kỳ | Mục tiêu đạt | Chưa đạt, lý do | Điều chỉnh kỳ sau |
-|---|---|---|---|
-| HK1 (2026–2027) | | | |
-
-*Mã chứng chỉ tra trên trang chính thức ngày 09/12/2026; tra lại trước khi đăng ký thi.*
+Nguồn: lhu.edu.vn – "Bridging education and Japanese businesses" (08/2025); jlpt.jp; itpec.org.

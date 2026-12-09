@@ -1,6 +1,6 @@
 # PLP 4 năm – Cao Quốc Nhật
 
-- **MSSV:** …………  ·  **Lớp:** …………
+- **MSSV:** 126001194  ·  **Lớp:** 26CT112
 - **Định hướng:** Phát triển game (Unity, Gameplay) · 2026–2030
 - **Mục tiêu cuối năm 4:** có nền tảng lập trình, hoàn thành 2–3 sản phẩm game, có portfolio và sẵn sàng ứng tuyển Junior Game Developer
 
@@ -24,3 +24,9 @@ Dùng AI gợi ý ý tưởng game, giải thích lỗi code và lập checklist
 | HK1 (2026–2027) | | | |
 
 *Chứng chỉ và chỉ tiêu là mục tiêu dự kiến; kiểm tra yêu cầu và mã bài thi tại đơn vị cấp trước khi đăng ký.*
+
+## Tại Trường Đại học Lạc Hồng
+
+năm 1 học Nhập môn CNTT (111106), lập PLP; năm 2 dự thi ICProjects với một game có ứng dụng AI; năm 3 thực tập theo kế hoạch Khoa; năm 4 khóa luận đạt chuẩn đầu ra SO1–SO5.
+
+Nguồn: giáo trình Nhập môn CNTT (Build-IT, Oracle Academy); ICProjects 2026 – Khoa CNTT; Chuẩn đầu ra CTĐT niên khóa 2025 của Trường.

@@ -1,6 +1,6 @@
 # PLP 4 năm – Trương Tuấn Phong
 
-- **MSSV:** …………  ·  **Lớp:** …………
+- **MSSV:** 126001414  ·  **Lớp:** 26CT112
 - **Định hướng:** 3D Game Art (nhân vật)
 - **Mục tiêu khi tốt nghiệp:** thực tập/Junior 3D Artist tại studio, có portfolio 3–5 nhân vật
 
@@ -22,3 +22,9 @@ Kiểm tra → Đối chiếu → Điều chỉnh. Ghi lại ở đây, mỗi l�
 | HK1 (2026–2027) | | | |
 
 *Chứng chỉ Unity không có mã số đề thi, gọi theo tên chính thức; tra lại yêu cầu tại Unity/Certiport trước khi đăng ký.*
+
+## Tại Trường Đại học Lạc Hồng
+
+năm 1 học Nhập môn CNTT (111106), lập PLP; năm 2 vào một đội ICProjects liên ngành của Khoa, phụ trách phần đồ họa/3D; năm 3 thực tập theo kế hoạch Khoa; năm 4 khóa luận đạt chuẩn đầu ra SO1–SO5.
+
+Nguồn: giáo trình Nhập môn CNTT (Build-IT, Oracle Academy); ICProjects 2026 – Khoa CNTT; Chuẩn đầu ra CTĐT niên khóa 2025 của Trường.

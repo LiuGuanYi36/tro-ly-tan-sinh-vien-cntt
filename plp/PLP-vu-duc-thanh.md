@@ -20,3 +20,9 @@ Kiểm tra → Đối chiếu → Điều chỉnh. Ghi lại ở đây, mỗi l�
 | HK1 (2026–2027) | | | |
 
 *Mã chứng chỉ tra trên trang chính thức ngày 09/12/2026; tra lại trước khi đăng ký thi.*
+
+## Tại Trường Đại học Lạc Hồng
+
+năm 1 học Nhập môn CNTT (111106), dự thi ICProjects của Khoa; năm 2 học Oracle Academy tại Khoa để thi 1Z0-071; năm 3 thực tập theo kế hoạch Khoa, tham gia Build-IT; năm 4 khóa luận đạt chuẩn đầu ra SO1–SO5.
+
+Nguồn: giáo trình Nhập môn CNTT (Build-IT, Oracle Academy); ICProjects 2026 – Khoa CNTT; Chuẩn đầu ra CTĐT niên khóa 2025 của Trường.
