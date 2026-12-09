@@ -17,7 +17,7 @@ Chatbot hỏi đáp cho tân sinh viên, **chỉ trả lời từ tài liệu h�
 | Vũ Đức Thanh (nhóm trưởng) | 126001134 | Phát triển chatbot | Phần mềm tích hợp AI và web |
 | Mai Ngọc Minh Thư | 126000577 | Dữ liệu và kiểm thử | Lập trình game, hướng Nhật Bản |
 | Trương Tuấn Phong | 126001414 | An toàn và kiểm chứng | 3D Game Art |
-| Cao Quốc Nhật | 126001194 | Kho mã, triển khai site | Phát triển game (Unity) |
+| Cao Quốc Nhật | 126001196 | Kho mã, triển khai site | Phát triển game (Unity) |
 | Hoàng Vinh Quang | 126001321 | Điều phối tiến độ, báo cáo, slide | Hệ thống thông tin / BA |
 
 ## Cấu trúc kho
