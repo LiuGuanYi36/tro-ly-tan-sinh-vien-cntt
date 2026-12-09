@@ -1,6 +1,6 @@
 # PLP 4 năm – Cao Quốc Nhật
 
-- **MSSV:** 126001194  ·  **Lớp:** 26CT112
+- **MSSV:** 126001196  ·  **Lớp:** 26CT112
 - **Định hướng:** Phát triển game (Unity, Gameplay) · 2026–2030
 - **Mục tiêu cuối năm 4:** có nền tảng lập trình, hoàn thành 2–3 sản phẩm game, có portfolio và sẵn sàng ứng tuyển Junior Game Developer
 
