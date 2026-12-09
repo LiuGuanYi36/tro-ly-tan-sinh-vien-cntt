@@ -2,7 +2,7 @@
 
 Chatbot hỏi đáp cho tân sinh viên, **chỉ trả lời từ tài liệu học phần** Nhập môn Công nghệ Thông tin (111106). Mỗi câu trả lời kèm mục và trang trong giáo trình; câu hỏi không có trong tài liệu được trả lời "Tài liệu không đề cập".
 
-> Đồ án cuối kỳ của nhóm lớp 26CT112, Khoa CNTT – Trường Đại học Lạc Hồng. Đây là đồ án sinh viên, không phải kênh thông tin chính thức của Khoa/Trường.
+> Đồ án cuối kỳ của nhóm lớp 26CT112, Khoa CNTT – Trường Đại học Lạc Hồng; giảng viên bộ môn: Vân Đình Vỹ Phương. Đây là đồ án sinh viên, không phải kênh thông tin chính thức của Khoa/Trường.
 
 **Demo trực tuyến:** https://liuguanyi36.github.io/tro-ly-tan-sinh-vien-cntt/
 
