@@ -19,3 +19,16 @@
 - Điều kiện vào chương trình Kỹ sư Việt–Nhật và học chuyển tiếp sang Nhật.
 
 Nguồn: lhu.edu.vn – "Bridging education and Japanese businesses" (08/2025); jlpt.jp; itpec.org.
+
+## Ngoại khóa, sân chơi và chuẩn đầu ra (PLO)
+
+*Nhóm bổ sung tên sân chơi cụ thể và cột PLO theo Bảng 9.3 giáo trình; bạn xác nhận hoặc sửa.*
+
+| Năm | Ngoại khóa, sân chơi | Gắn PLO |
+|---|---|---|
+| 1 | Global Game Jam 2027 (25–31/01/2027); học tiếng Nhật tại Trường | PLO1, PLO3 |
+| 2 | Global Game Jam (cuối tháng 1 hằng năm); tìm hiểu CT Kỹ sư Việt–Nhật ngành CNTT | PLO1, PLO2 |
+| 3 | Thực tập tại Nhật (khoảng 100 SV LHU/năm) | PLO2, PLO4, PLO5 |
+| 4 | Japan Job Fair của Trường; khóa luận đạt SO1–SO5 | PLO3, PLO5 |
+
+Minh chứng ngoại khóa: giấy chứng nhận hoặc trang kết quả của ban tổ chức. Global Game Jam 2027: 25–31/01/2027 (globalgamejam.org).

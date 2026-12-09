@@ -28,3 +28,16 @@ Kiểm tra → Đối chiếu → Điều chỉnh. Ghi lại ở đây, mỗi l�
 năm 1 học Nhập môn CNTT (111106), lập PLP; năm 2 vào một đội ICProjects liên ngành của Khoa, phụ trách phần đồ họa/3D; năm 3 thực tập theo kế hoạch Khoa; năm 4 khóa luận đạt chuẩn đầu ra SO1–SO5.
 
 Nguồn: giáo trình Nhập môn CNTT (Build-IT, Oracle Academy); ICProjects 2026 – Khoa CNTT; Chuẩn đầu ra CTĐT niên khóa 2025 của Trường.
+
+## Ngoại khóa, sân chơi và chuẩn đầu ra (PLO)
+
+*Nhóm bổ sung tên sân chơi cụ thể và cột PLO theo Bảng 9.3 giáo trình; bạn xác nhận hoặc sửa.*
+
+| Năm | Ngoại khóa, sân chơi | Gắn PLO |
+|---|---|---|
+| 1 | Global Game Jam 2027 (25–31/01/2027), vai trò 3D art | PLO1, PLO3 |
+| 2 | ICProjects của Khoa: đội liên ngành, phần đồ họa 3D | PLO1, PLO2 |
+| 3 | Game Jam / đồ án nhóm; thực tập theo kế hoạch Khoa | PLO2, PLO4, PLO5 |
+| 4 | Khóa luận đạt chuẩn đầu ra SO1–SO5; portfolio công khai | PLO3, PLO5 |
+
+Minh chứng ngoại khóa: giấy chứng nhận hoặc trang kết quả của ban tổ chức. Global Game Jam 2027: 25–31/01/2027 (globalgamejam.org).
