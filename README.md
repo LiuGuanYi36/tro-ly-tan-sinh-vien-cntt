@@ -4,7 +4,8 @@ Chatbot hỏi đáp cho tân sinh viên, **chỉ trả lời từ tài liệu h�
 
 > Đồ án cuối kỳ của nhóm Chạm Cỏ, lớp 26CT112, Khoa CNTT – Trường Đại học Lạc Hồng; giảng viên bộ môn: Vân Đình Vỹ Phương. Đây là đồ án sinh viên, không phải kênh thông tin chính thức của Khoa/Trường.
 
-**Demo trực tuyến:** https://liuguanyi36.github.io/tro-ly-tan-sinh-vien-cntt/
+**Demo trực tuyến:** https://touchglass.netlify.app  
+**Bản dự phòng (GitHub Pages):** https://liuguanyi36.github.io/tro-ly-tan-sinh-vien-cntt/
 
 **Video demo dự phòng:** [docs/Video-demo.mp4](docs/Video-demo.mp4)
 
