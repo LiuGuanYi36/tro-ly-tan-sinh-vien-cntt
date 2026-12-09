@@ -4,7 +4,7 @@
 - **Định hướng:** Lập trình game (Unity), hướng Nhật Bản
 - **Mục tiêu năm 4:** 2–3 tựa game hoàn chỉnh đăng tải công khai; sẵn sàng đi làm hoặc học tiếp tại Nhật
 
-*Nội dung do Thư tự lập (tệp Excel "Lộ trình học tập và phát triển ngành lập trình game (4 năm)"). Cột "Tại LHU" do nhóm bổ sung. Tệp gốc ghi "MOS World" – nhóm hiểu là MOS Word (MO-110), Thư xác nhận lại.*
+*Nội dung do Thư tự lập (tệp Excel "Lộ trình học tập và phát triển ngành lập trình game (4 năm)"). Cột "Tại LHU" do nhóm bổ sung. Tệp gốc ghi "MOS World" – nhóm hiểu là MOS Word (MO-110).*
 
 | Năm | Mục tiêu | Nội dung phát triển | Sản phẩm / kết quả | Chứng chỉ / ngoại ngữ | Tại LHU |
 |---|---|---|---|---|---|
@@ -21,8 +21,6 @@
 Nguồn: lhu.edu.vn – "Bridging education and Japanese businesses" (08/2025); jlpt.jp; itpec.org.
 
 ## Ngoại khóa, sân chơi và chuẩn đầu ra (PLO)
-
-*Nhóm bổ sung tên sân chơi cụ thể và cột PLO theo Bảng 9.3 giáo trình; bạn xác nhận hoặc sửa.*
 
 | Năm | Ngoại khóa, sân chơi | Gắn PLO |
 |---|---|---|
