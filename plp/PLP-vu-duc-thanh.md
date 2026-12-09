@@ -1,0 +1,22 @@
+# PLP 4 năm – Vũ Đức Thanh
+
+- **MSSV:** 126001134  ·  **Lớp:** 26CT112
+- **Trụ cột năng lực:** Phát triển phần mềm tích hợp AI và web
+- **Mục tiêu khi tốt nghiệp:** Junior Full-stack Developer xây dựng ứng dụng web có tích hợp mô hình ngôn ngữ lớn
+
+| Năm | Học tập | Chuyên môn & chứng chỉ | Ngoại ngữ | Ngoại khóa & dự án | PLO |
+|---|---|---|---|---|---|
+| 1 | Điểm TB tích lũy ≥ 3,0/4; Nhập môn lập trình đạt B+ trở lên | PCEP-30-03 (HK2); GitHub Foundations GH-900 (hè) | TOEIC L&R ≥ 450 trước HK3 | Vào 1 CLB học thuật từ HK1; đưa chatbot đồ án lên web; GitHub có commit mỗi tuần | PLO1, PLO3 |
+| 2 | Điểm TB ≥ 3,2; Cơ sở dữ liệu, Lập trình web đạt A | Oracle Database SQL 1Z0-071; Azure AI Fundamentals AI-901; GitHub Copilot GH-300 | TOEIC ≥ 550; đọc tài liệu React/Node bản gốc 2 trang/tuần | 2 dự án web full-stack (React + REST API) có README; 1 hackathon | PLO1, PLO2 |
+| 3 | Chọn chuyên ngành phần mềm; đồ án chuyên ngành có tích hợp LLM | AWS Developer – Associate DVA-C03; AWS AI Practitioner AIF-C01 | TOEIC ≥ 650 hoặc IELTS 5.5 | Thực tập Intern web/AI theo kế hoạch Khoa; 1 đề tài NCKH về RAG | PLO2, PLO4, PLO5 |
+| 4 | Khóa luận: hệ thống hỏi đáp RAG cho Khoa | (Tùy chọn) AWS Generative AI Developer – Professional AIP-C01 | IELTS 6.0 hoặc TOEIC ≥ 750 | Portfolio (GitHub + site cá nhân), CV kỹ thuật; phỏng vấn ≥ 5 công ty | PLO3, PLO5 |
+
+## Theo dõi cuối mỗi học kỳ
+
+Kiểm tra → Đối chiếu → Điều chỉnh. Ghi lại ở đây, mỗi lần một dòng.
+
+| Học kỳ | Mục tiêu đạt | Chưa đạt, lý do | Điều chỉnh kỳ sau |
+|---|---|---|---|
+| HK1 (2026–2027) | | | |
+
+*Mã chứng chỉ tra trên trang chính thức ngày 09/12/2026; tra lại trước khi đăng ký thi.*
