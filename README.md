@@ -4,7 +4,7 @@ Chatbot hỏi đáp cho tân sinh viên, **chỉ trả lời từ tài liệu h�
 
 > Đồ án cuối kỳ của nhóm lớp 26CT112, Khoa CNTT – Trường Đại học Lạc Hồng. Đây là đồ án sinh viên, không phải kênh thông tin chính thức của Khoa/Trường.
 
-**Demo trực tuyến:** https://`<tên-tài-khoản>`.github.io/tro-ly-tan-sinh-vien-cntt/ *(cập nhật sau khi bật GitHub Pages)*
+**Demo trực tuyến:** https://liuguanyi36.github.io/tro-ly-tan-sinh-vien-cntt/
 
 ## Thành viên
 
