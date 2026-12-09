@@ -3,13 +3,14 @@
 - **MSSV:** 126001134  ·  **Lớp:** 26CT112
 - **Trụ cột năng lực:** Phát triển phần mềm tích hợp AI và web
 - **Mục tiêu khi tốt nghiệp:** Junior Full-stack Developer xây dựng ứng dụng web có tích hợp mô hình ngôn ngữ lớn
+- **Ngoại ngữ:** tiếng Anh (TOEIC) và học thêm tiếng Trung (HSK 3.0); không thi IELTS
 
 | Năm | Học tập | Chuyên môn & chứng chỉ | Ngoại ngữ | Ngoại khóa & dự án | PLO |
 |---|---|---|---|---|---|
-| 1 | Điểm TB tích lũy ≥ 3,0/4; Nhập môn lập trình đạt B+ trở lên | PCEP-30-03 (HK2); GitHub Foundations GH-900 (hè) | TOEIC L&R ≥ 450 trước HK3 | Vào 1 CLB học thuật từ HK1; đưa chatbot đồ án lên web; GitHub có commit mỗi tuần | PLO1, PLO3 |
-| 2 | Điểm TB ≥ 3,2; Cơ sở dữ liệu, Lập trình web đạt A | Oracle Database SQL 1Z0-071; Azure AI Fundamentals AI-901; GitHub Copilot GH-300 | TOEIC ≥ 550; đọc tài liệu React/Node bản gốc 2 trang/tuần | 2 dự án web full-stack (React + REST API) có README; 1 hackathon | PLO1, PLO2 |
-| 3 | Chọn chuyên ngành phần mềm; đồ án chuyên ngành có tích hợp LLM | AWS Developer – Associate DVA-C03; AWS AI Practitioner AIF-C01 | TOEIC ≥ 650 hoặc IELTS 5.5 | Thực tập Intern web/AI theo kế hoạch Khoa; 1 đề tài NCKH về RAG | PLO2, PLO4, PLO5 |
-| 4 | Khóa luận: hệ thống hỏi đáp RAG cho Khoa | (Tùy chọn) AWS Generative AI Developer – Professional AIP-C01 | IELTS 6.0 hoặc TOEIC ≥ 750 | Portfolio (GitHub + site cá nhân), CV kỹ thuật; phỏng vấn ≥ 5 công ty | PLO3, PLO5 |
+| 1 | Điểm TB tích lũy ≥ 3,0/4; Nhập môn lập trình đạt B+ trở lên | PCEP-30-03 (HK2); GitHub Foundations GH-900 (hè) | TOEIC L&R ≥ 450 trước HK3; HSK 1 | Vào 1 CLB học thuật từ HK1; đưa chatbot đồ án lên web; GitHub có commit mỗi tuần | PLO1, PLO3 |
+| 2 | Điểm TB ≥ 3,2; Cơ sở dữ liệu, Lập trình web đạt A | Oracle Database SQL 1Z0-071; Azure AI Fundamentals AI-901; GitHub Copilot GH-300 | TOEIC ≥ 550; HSK 2; đọc tài liệu React/Node bản gốc 2 trang/tuần | 2 dự án web full-stack (React + REST API) có README; 1 hackathon | PLO1, PLO2 |
+| 3 | Chọn chuyên ngành phần mềm; đồ án chuyên ngành có tích hợp LLM | AWS Developer – Associate DVA-C03; AWS AI Practitioner AIF-C01 | TOEIC ≥ 650; HSK 3 kèm thi nói | Thực tập Intern web/AI theo kế hoạch Khoa; 1 đề tài NCKH về RAG | PLO2, PLO4, PLO5 |
+| 4 | Khóa luận: hệ thống hỏi đáp RAG cho Khoa | (Tùy chọn) AWS Generative AI Developer – Professional AIP-C01 | TOEIC ≥ 750; HSK 4 | Portfolio (GitHub + site cá nhân), CV kỹ thuật; phỏng vấn ≥ 5 công ty | PLO3, PLO5 |
 
 ## Theo dõi cuối mỗi học kỳ
 
@@ -23,6 +24,8 @@ Kiểm tra → Đối chiếu → Điều chỉnh. Ghi lại ở đây, mỗi l�
 
 ## Tại Trường Đại học Lạc Hồng
 
-năm 1 học Nhập môn CNTT (111106), dự thi ICProjects của Khoa; năm 2 học Oracle Academy tại Khoa để thi 1Z0-071; năm 3 thực tập theo kế hoạch Khoa, tham gia Build-IT; năm 4 khóa luận đạt chuẩn đầu ra SO1–SO5.
+năm 1 học Nhập môn CNTT (111106), dự thi ICProjects của Khoa; năm 2 học Oracle Academy tại Khoa để thi 1Z0-071, hỏi ngành Ngôn ngữ Trung Quốc của Trường về việc học tiếng Trung; năm 3 thực tập theo kế hoạch Khoa, tham gia Build-IT; năm 4 khóa luận đạt chuẩn đầu ra SO1–SO5.
 
 Nguồn: giáo trình Nhập môn CNTT (Build-IT, Oracle Academy); ICProjects 2026 – Khoa CNTT; Chuẩn đầu ra CTĐT niên khóa 2025 của Trường.
+
+HSK 3.0 (3 bậc, 9 cấp) thay bản cũ từ 13/12/2026; miền Nam ít điểm thi nên đăng ký sớm.
