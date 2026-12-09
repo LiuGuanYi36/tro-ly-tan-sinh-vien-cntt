@@ -11,10 +11,10 @@ Chatbot hỏi đáp cho tân sinh viên, **chỉ trả lời từ tài liệu h�
 | Họ và tên | MSSV | Vai trò | Hướng nghề (PLP) |
 |---|---|---|---|
 | Vũ Đức Thanh (nhóm trưởng) | 126001134 | Phát triển chatbot | Phần mềm tích hợp AI và web |
-| Mai Ngọc Minh Thư | | Dữ liệu và kiểm thử | AI và khoa học dữ liệu |
-| Trương Tuấn Phong | | An toàn và kiểm chứng | 3D Game Art |
-| Cao Quốc Nhật | | Kho mã, triển khai site | Phát triển game (Unity) |
-| Hoàng Vinh Quang | | Điều phối tiến độ, báo cáo, slide | Tư duy sản phẩm và kỹ năng |
+| Mai Ngọc Minh Thư | 126000577 | Dữ liệu và kiểm thử | Lập trình game, hướng Nhật Bản |
+| Trương Tuấn Phong | 126001414 | An toàn và kiểm chứng | 3D Game Art |
+| Cao Quốc Nhật | 126001194 | Kho mã, triển khai site | Phát triển game (Unity) |
+| Hoàng Vinh Quang | 126001321 | Điều phối tiến độ, báo cáo, slide | PLP bổ sung sau |
 
 ## Cấu trúc kho
 
