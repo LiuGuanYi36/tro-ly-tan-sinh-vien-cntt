@@ -1,29 +1,333 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vũ Đức Thanh – Hồ sơ điện tử Nhập môn CNTT</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.6 'Segoe UI',Arial,sans-serif;color:#1d2b33;background:#f4f7f8}
-header{background:#0f4c5c;color:#fff;padding:36px 20px 28px}header .w,main{max-width:1000px;margin:0 auto}
-header h1{margin:0 0 4px;font-size:32px}header p{margin:2px 0;opacity:.9}.tag{display:inline-block;background:#e8772e;color:#fff;border-radius:14px;padding:2px 12px;font-size:13px;font-weight:600;margin-top:10px}
-nav{background:#0b3a46;position:sticky;top:0;z-index:5}nav .w{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:4px;padding:6px 20px}nav a{color:#d8eef2;text-decoration:none;padding:6px 10px;border-radius:6px;font-size:14px}nav a:hover{background:#145c6e}
-main{padding:10px 20px 40px}section{background:#fff;border-radius:10px;padding:20px 24px;margin:18px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-h2{color:#0f4c5c;margin:0 0 12px;font-size:22px}h3{margin:16px 0 6px;font-size:17px;color:#0f4c5c}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.kv{background:#f4f9fa;border:1px solid #cfe3e8;border-radius:8px;padding:10px 12px}.kv b{display:block;font-size:12px;color:#5a7a84;text-transform:uppercase;letter-spacing:.5px}
-table{width:100%;border-collapse:collapse;font-size:14.5px}th,td{border:1px solid #cfdde1;padding:7px 9px;vertical-align:top;text-align:left}th{background:#0f4c5c;color:#fff}tr:nth-child(even) td{background:#f7fbfc}
-.ch{border-left:4px solid #0f4c5c;padding:4px 0 4px 14px;margin:14px 0}.ch ul{margin:4px 0 6px;padding-left:20px}.ap{background:#fff4ec;border-radius:6px;padding:6px 10px;font-size:15px}.ap b{color:#c25a14}
-.links a{display:inline-block;margin:4px 8px 4px 0;background:#0f4c5c;color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px;font-size:14px}
-footer{text-align:center;color:#6b858d;font-size:13px;padding:0 20px 30px}.note{font-size:14px;color:#4e6a73}
-@media(max-width:640px){table{font-size:13px}th,td{padding:5px}}</style></head><body>
-<header><div class="w"><h1>Vũ Đức Thanh</h1><p>MSSV 126001134 · Lớp 26CT112 · Nhóm Chạm Cỏ · Ngành Công nghệ Thông tin</p><p>Khoa Công nghệ Thông tin – Trường Đại học Lạc Hồng</p><span class="tag">Hồ sơ điện tử · Nhập môn CNTT (111106) · GV Vân Đình Vỹ Phương</span></div></header>
-<nav><div class="w"><a href="#gioi-thieu">Giới thiệu</a><a href="#noi-dung">Nội dung học phần</a><a href="#plp">Lộ trình 4 năm</a><a href="#do-an">Đồ án nhóm</a><a href="#ai">Khai báo AI</a><a href="index.html">Thành viên khác</a></div></nav>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vũ Đức Thanh – Hồ sơ điện tử Nhập môn CNTT</title>
+<meta name="description" content="Hồ sơ điện tử của Vũ Đức Thanh, MSSV 126001134, lớp 26CT112, nhóm Chạm Cỏ – Khoa Công nghệ Thông tin, Trường Đại học Lạc Hồng.">
+<style>
+:root{--paper:#fbf8f3;--card:#fff;--ink:#1c2733;--muted:#5b6b75;--line:#e6dfd3;--seal:#b83a2b;--seal-soft:#fbeeea;--teal:#0f4c5c;--teal-soft:#eaf3f5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+a{color:var(--teal)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:0}
+.layout{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:280px 1fr;gap:36px;padding:0 24px}
+/* sidebar */
+aside{position:sticky;top:0;align-self:start;height:100vh;padding:40px 0 24px;display:flex;flex-direction:column}
+.seal{width:68px;height:68px;background:var(--seal);color:#fff;display:grid;place-items:center;font:700 22px/1 Georgia,serif;letter-spacing:1px;border-radius:6px;box-shadow:inset 0 0 0 3px #fff3,inset 0 0 0 5px var(--seal)}
+aside h1{font-size:28px;margin:18px 0 4px}
+aside .who{color:var(--muted);font-size:14px;line-height:1.55}
+aside .who b{color:var(--ink);font-weight:600}
+aside nav{margin-top:26px;display:flex;flex-direction:column;border-left:2px solid var(--line)}
+aside nav a{color:var(--muted);text-decoration:none;padding:5px 0 5px 14px;margin-left:-2px;border-left:2px solid transparent;font-size:15px}
+aside nav a:hover{color:var(--seal);border-left-color:var(--seal)}
+aside .foot{margin-top:auto;font-size:12.5px;color:var(--muted)}
+/* main */
+main{padding:40px 0 60px;min-width:0}
+section{margin:0 0 56px}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--seal);margin-bottom:8px}
+section>h2{font-size:30px;margin-bottom:14px}
+.lead{font-family:Georgia,serif;font-size:27px;line-height:1.4;margin:6px 0 18px;max-width:780px}
+.lead em{color:var(--seal);font-style:normal}
+p{margin:0 0 12px;max-width:780px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.fact b{display:block;font-size:11.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.note{font-size:14px;color:var(--muted)}
+/* chapter map */
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 26px}
+.map a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);font-size:14.5px;line-height:1.45}
+.map a:hover{border-color:var(--seal)}
+.map .n{font:700 13px Georgia,serif;color:var(--seal);display:block;margin-bottom:2px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:0 0 14px;display:grid;grid-template-columns:52px 1fr;gap:0 16px}
+.ch .num{width:44px;height:44px;border:2px solid var(--seal);color:var(--seal);border-radius:6px;display:grid;place-items:center;font:700 19px Georgia,serif}
+.ch h3{font-size:20px;margin:6px 0 10px}
+.ch ul{margin:0 0 12px;padding-left:18px}
+.ch li{margin:3px 0}
+.ch .src{color:var(--muted);font-size:13px;white-space:nowrap}
+.mine{background:var(--seal-soft);border-left:3px solid var(--seal);border-radius:0 8px 8px 0;padding:9px 13px;font-size:15px}
+.mine b{color:var(--seal)}
+/* project */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 18px}
+.stat{background:var(--teal);color:#fff;border-radius:10px;padding:14px 16px}
+.stat b{display:block;font:700 30px/1.1 Georgia,serif}
+.stat span{font-size:13.5px;opacity:.9}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:14.5px;border:1px solid var(--line)}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--teal-soft);color:var(--teal);font-weight:700}
+td.c,th.c{text-align:center}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.role{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.role h3{font-size:17px;margin-bottom:6px;color:var(--teal)}
+.role ul{margin:0;padding-left:18px;font-size:15px}
+.lessons{counter-reset:l;list-style:none;padding:0;margin:12px 0 0}
+.lessons li{counter-increment:l;position:relative;padding:0 0 10px 38px;max-width:780px}
+.lessons li:before{content:counter(l);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--seal);color:#fff;font:700 13px/26px Georgia,serif;text-align:center}
+/* plp */
+.years{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.yr{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:14px 15px;font-size:14px;line-height:1.5}
+.yr:last-child{border-top-color:var(--seal)}
+.yr h3{font-size:18px}
+.yr .t{color:var(--muted);font-size:13px;margin-bottom:8px}
+.yr dl{margin:0}
+.yr dt{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--seal);margin-top:8px}
+.yr dd{margin:1px 0 0}
+.plo{display:inline-block;margin-top:10px;background:var(--teal-soft);color:var(--teal);font-weight:700;font-size:12.5px;border-radius:12px;padding:2px 10px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{background:var(--ink);color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-size:14px}
+.links a.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+@media (max-width:900px){
+ .layout{grid-template-columns:1fr;gap:0}
+ aside{position:static;height:auto;padding:28px 0 0}
+ aside nav{flex-direction:row;flex-wrap:wrap;border-left:none;gap:4px 12px}
+ aside nav a{padding:2px 0;border:none;margin:0}
+ aside .foot{display:none}
+ .facts{grid-template-columns:1fr 1fr}.map{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.years{grid-template-columns:1fr 1fr}.roles{grid-template-columns:1fr}
+ .lead{font-size:23px}
+}
+@media (max-width:560px){.map,.years{grid-template-columns:1fr}.ch{grid-template-columns:1fr}.ch .num{margin-bottom:6px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="seal" aria-hidden="true">VĐT</div>
+  <h1>Vũ Đức Thanh</h1>
+  <div class="who"><b>MSSV 126001134</b> · Lớp 26CT112<br>Nhóm trưởng nhóm <b>Chạm Cỏ</b><br>Khoa Công nghệ Thông tin<br>Trường Đại học Lạc Hồng</div>
+  <nav aria-label="Mục lục">
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#noi-dung">9 chương theo cách tôi hiểu</a>
+    <a href="#do-an">Đồ án: phần việc của tôi</a>
+    <a href="#plp">Lộ trình 4 năm</a>
+    <a href="#nhin-lai">Nhìn lại</a>
+    <a href="#ai">Khai báo sử dụng AI</a>
+    <a href="index.html">Thành viên khác</a>
+  </nav>
+  <div class="foot">Hồ sơ điện tử · Nhập môn Công nghệ Thông tin (111106)<br>Giảng viên: Vân Đình Vỹ Phương · 12/2026</div>
+</aside>
+
 <main>
-<section id="gioi-thieu"><h2>Giới thiệu</h2><div class="grid">
-<div class="kv"><b>Định hướng nghề</b>Phát triển phần mềm tích hợp AI và web</div><div class="kv"><b>Mục tiêu năm 4</b>Junior Full-stack Developer xây dựng ứng dụng web tích hợp mô hình ngôn ngữ lớn</div>
-<div class="kv"><b>Ngoại ngữ</b>Tiếng Trung là ngoại ngữ chính (đến HSK 6); tiếng Anh phục vụ chuyên ngành, TOEIC ≥ 500 năm 4</div><div class="kv"><b>Vai trò trong đồ án</b>Nhóm trưởng; phát triển chatbot</div></div></section>
-<section id="noi-dung"><h2>Nội dung học phần – 9 chương</h2><p class="note">Ý chính rút từ giáo trình Nhập môn Công nghệ Thông tin (Khoa CNTT, bản 2026), ghi kèm mục và trang; mỗi chương có một điều tôi áp dụng cho bản thân.</p><div class='ch'><h3>Chương 1. Trường, Khoa và ngành CNTT</h3><ul><li>Trường Đại học Lạc Hồng thành lập năm 1997, là trường đại học đầu tiên của Đồng Nai (mục 1.1.1, tr. 9).</li><li>Khoa CNTT ở dãy nhà B, Cơ sở 1; có ba trung tâm gắn với doanh nghiệp: Build-IT, Oracle Academy, Cisco Networking Academy (mục 1.1.2, tr. 9–10).</li><li>ABET kiểm định từng chương trình, không kiểm định cả trường; ngày 18/10/2023 hai chương trình của Trường được công nhận 6 năm (mục 1.1.3, tr. 10).</li><li>Kênh học tập chính: email @lhu.edu.vn, learn.lhu.edu.vn, cổng thông tin sinh viên, cố vấn học tập (mục 1.3.1, tr. 12).</li></ul><div class='ap'><b>Tôi áp dụng:</b> Học Oracle Academy ngay tại Khoa để thi 1Z0-071 ở năm 2; hỏi Khoa qua cntt@lhu.edu.vn khi cần.</div></div><div class='ch'><h3>Chương 2. Chương trình đào tạo theo chuẩn ABET</h3><ul><li>3 mục tiêu đào tạo (PEO) và 5 chuẩn đầu ra: PLO1 áp dụng kiến thức, PLO2 thiết kế, PLO3 giao tiếp, PLO4 kiểm tra – đo lường, PLO5 làm việc nhóm (mục 2.2–2.3.1, tr. 17–18).</li><li>Chuỗi CLO → PI → PLO: mỗi bài đánh giá của học phần góp vào một chuẩn đầu ra của cả khóa (mục 2.3.3, tr. 18–19).</li><li>Học phần tiên quyết phải đạt trước, trượt sẽ kéo chậm cả chuỗi phía sau (mục 2.4, tr. 19).</li><li>Năm trụ cột năng lực: phần mềm tích hợp AI; AI và khoa học dữ liệu; an ninh mạng; điện toán đám mây và DevOps; tư duy sản phẩm và kỹ năng (mục 2.5.2, tr. 20).</li></ul><div class='ap'><b>Tôi áp dụng:</b> Chọn trụ cột phát triển phần mềm tích hợp AI; mỗi năm trong PLP của tôi gắn với PLO cụ thể.</div></div><div class='ch'><h3>Chương 3. Nghề nghiệp và thị trường lao động</h3><ul><li>Scrum: sprint tối đa một tháng; Sprint Planning, Daily Scrum 15 phút, Sprint Review, Sprint Retrospective (mục 3.2.1, tr. 24).</li><li>Cấp bậc: Intern → Fresher → Junior → Middle → Senior → Tech Lead; thăng tiến theo năng lực thực tế (mục 3.3.1, tr. 25).</li><li>Đọc báo cáo lương đúng cách: trung vị không phải mức chắc chắn nhận được; luôn ghi tên báo cáo và năm khi trích (mục 3.3.2, tr. 25–26).</li><li>Hồ sơ GitHub từ năm nhất: README giới thiệu, kho bài tập có hướng dẫn, commit đều đặn (mục 3.4.1, tr. 26).</li></ul><div class='ap'><b>Tôi áp dụng:</b> Mục tiêu năm 4 là Junior Full-stack Developer; hồ sơ GitHub bắt đầu từ kho đồ án nhóm.</div></div><div class='ch'><h3>Chương 4. Học đại học và làm nghề chuyên nghiệp</h3><ul><li>Một tín chỉ bằng 50 giờ học tập định mức; học phần 3 tín chỉ cần khoảng 150 giờ, phần lớn là tự học (mục 4.1.1, tr. 30).</li><li>Quản lý thời gian: ma trận khẩn cấp – quan trọng, Pomodoro 25 phút, khối thời gian cố định trong tuần.</li><li>Email học thuật: gửi từ @lhu.edu.vn, tiêu đề có mã học phần, lớp, mục đích (mục 4.2.1, tr. 31).</li><li>Mã sạch: tên có nghĩa, hàm ngắn làm một việc, không lặp lại (mục 4.3.2, tr. 32); tôn trọng dữ liệu cá nhân và giấy phép mã nguồn mở.</li></ul><div class='ap'><b>Tôi áp dụng:</b> Giữ khối thời gian cố định mỗi tuần cho HSK và chứng chỉ, nhóm việc quan trọng nhưng chưa khẩn cấp.</div></div><div class='ch'><h3>Chương 5. AI tạo sinh và kỹ thuật viết prompt</h3><ul><li>Mô hình ngôn ngữ lớn sinh văn bản theo xác suất nên trôi chảy nhưng có thể sai (ảo giác).</li><li>Điều khoản độ tuổi: ChatGPT cần cha mẹ đồng ý từ 13–18 tuổi; Claude từ 18 tuổi (mục 5.2.1, tr. 40).</li><li>Prompt 5 thành phần: Vai trò – Bối cảnh – Nhiệm vụ – Ràng buộc – Định dạng (mục 5.3.2, tr. 42).</li><li>Dùng AI như gia sư hỏi gợi mở, không để AI làm thay.</li></ul><div class='ap'><b>Tôi áp dụng:</b> Viết prompt hệ thống của chatbot đồ án theo đúng 5 thành phần.</div></div><div class='ch'><h3>Chương 6. Đọc, tóm tắt và ghi nhớ với AI</h3><ul><li>Tóm tắt nhiều cấp độ tùy mục đích đọc.</li><li>Kiểm tra bản tóm tắt bằng cách yêu cầu trích câu gốc và vị trí trong tài liệu.</li><li>Flashcard và ôn tập ngắt quãng giúp nhớ lâu hơn đọc lại nhiều lần.</li></ul><div class='ap'><b>Tôi áp dụng:</b> Mỗi câu trả lời của chatbot kèm mục và trang để người dùng tự kiểm tra lại.</div></div><div class='ch'><h3>Chương 7. Dịch thuật, kiểm chứng và liêm chính</h3><ul><li>Kiểm chứng 4 bước: tách nhận định → tìm nguồn gốc → đối chiếu ít nhất hai nguồn → ghi nhận hoặc bỏ (mục 7.4.2, tr. 58).</li><li>Giảm ảo giác bằng cách đưa tài liệu nguồn và buộc AI chỉ trả lời từ đó; không có thì nói &quot;Tài liệu không đề cập&quot; (mục 7.4.3).</li><li>Khai báo sử dụng AI: công cụ – dùng vào việc – phần trong báo cáo – cách kiểm tra lại (mục 7.5.2, tr. 59).</li></ul><div class='ap'><b>Tôi áp dụng:</b> Chatbot nói &quot;Tài liệu không đề cập&quot; khi giáo trình không có thông tin, đúng tinh thần mục 7.4.3.</div></div><div class='ch'><h3>Chương 8. AI hỗ trợ lập trình</h3><ul><li>Few-shot và chain-of-thought giúp AI làm đúng định dạng và suy luận từng bước.</li><li>Vibe coding có kiểm soát: hiểu bài toán, prompt có ngữ cảnh, đọc từng dòng, chạy thử nhiều trường hợp, không hiểu thì không nộp (mục 8.2.1, tr. 64).</li><li>Ứng dụng LLM có rủi ro riêng như chèn lệnh (prompt injection) theo OWASP Top 10 for LLM.</li></ul><div class='ap'><b>Tôi áp dụng:</b> Đọc từng dòng mã AI gợi ý trước khi đưa vào chatbot; thêm bộ lọc chặn câu chèn lệnh.</div></div><div class='ch'><h3>Chương 9. Kế hoạch phát triển cá nhân và đồ án</h3><ul><li>PLP 4 năm: mục tiêu cụ thể, đo được, có thời hạn; ví dụ chuẩn tiếng Anh TOEIC từ 400 trước học kỳ 6 (mục 9.2.1, tr. 71–72).</li><li>Thuyết trình 10–15 phút: mở đầu – giải pháp – demo – kết quả và bài học – phân công, kết luận (mục 9.3.1, tr. 73).</li><li>Đồ án chiếm 40%: sản phẩm và AI 30%, báo cáo 30%, thuyết trình và phản biện 20%, làm việc nhóm 20% (mục 9.4.2, tr. 74).</li></ul><div class='ap'><b>Tôi áp dụng:</b> Lập PLP với mốc đo được: GPA ≥ 3,0 năm 1, HSK 6 và TOEIC ≥ 500 năm 4.</div></div></section>
-<section id="plp"><h2>Lộ trình học tập 4 năm (PLP)</h2>
-<table><tr><th style="width:12%">Năm</th><th>Học tập, dự án</th><th style="width:20%">Chứng chỉ chuyên môn</th><th style="width:13%">Ngoại ngữ</th><th style="width:20%">Ngoại khóa, sân chơi</th><th style="width:10%">PLO</th></tr><tr><td><b>Năm 1</b><br>2026–2027</td><td><b>Nền tảng lập trình &amp; web</b><br>GPA ≥ 3,0; Nhập môn lập trình ≥ B+; đưa chatbot đồ án lên web</td><td>PCEP-30-03; GitHub Foundations (GH-900)</td><td>HSK 2; tiếng Anh chuyên ngành</td><td>CLB học thuật từ HK1; ICProjects của Khoa</td><td>PLO1, PLO3</td></tr><tr><td><b>Năm 2</b><br>2027–2028</td><td><b>Full-stack &amp; cơ sở dữ liệu</b><br>GPA ≥ 3,2; 2 dự án React + REST API; 1 hackathon</td><td>Oracle Database SQL (1Z0-071); Azure AI Fundamentals (AI-901); GitHub Copilot (GH-300)</td><td>HSK 3 kèm thi nói</td><td>Oracle Academy tại Khoa; Olympic Tin học / OlpAI sinh viên</td><td>PLO1, PLO2</td></tr><tr><td><b>Năm 3</b><br>2028–2029</td><td><b>Tích hợp AI vào sản phẩm</b><br>Đồ án chuyên ngành có LLM; thực tập Intern web/AI</td><td>AWS Developer – Associate (DVA-C03); AWS AI Practitioner (AIF-C01)</td><td>HSK 4, HSK 5</td><td>Đề tài NCKH về RAG dự Giải thưởng KH&amp;CN dành cho sinh viên</td><td>PLO2, PLO4, PLO5</td></tr><tr><td><b>Năm 4</b><br>2029–2030</td><td><b>Sẵn sàng đi làm</b><br>Khóa luận: hệ thống hỏi đáp RAG cho Khoa; portfolio; phỏng vấn ≥ 5 công ty</td><td>AWS Generative AI Developer – Professional (AIP-C01, tùy chọn)</td><td>HSK 6; TOEIC ≥ 500</td><td>Khóa luận đạt chuẩn đầu ra SO1–SO5</td><td>PLO3, PLO5</td></tr></table>
-<p class="note">Mã chứng chỉ tra trên trang chính thức ngày 09/12/2026. Minh chứng ngoại khóa: giấy chứng nhận hoặc trang kết quả của ban tổ chức. Cuối mỗi học kỳ tôi đối chiếu tiến độ và cập nhật bảng này.</p></section>
-<section id="do-an"><h2>Đồ án nhóm: Trợ lý Tân sinh viên CNTT</h2>
-<p>Chatbot hỏi đáp cho tân sinh viên, chỉ trả lời từ giáo trình, luôn ghi mục và trang; không có trong tài liệu thì trả lời "Tài liệu không đề cập". Nhóm Chạm Cỏ gồm 5 thành viên lớp 26CT112, báo cáo ngày 10/12/2026. Vai trò của tôi: <b>Nhóm trưởng; phát triển chatbot</b>.</p>
-<div class="links"><a href="https://touchglass.netlify.app">Demo trực tuyến</a><a href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt">Kho mã GitHub</a><a href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt/blob/main/docs/Video-demo.mp4">Video demo</a><a href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt/blob/main/docs/Bao-cao-do-an.pdf">Báo cáo PDF</a><a href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt/blob/main/plp/PLP-vu-duc-thanh.md">PLP dạng văn bản</a></div></section>
-<section id="ai"><h2>Khai báo sử dụng AI</h2><table><tr><th>Công cụ</th><th>Dùng vào việc</th><th>Cách kiểm tra lại</th></tr>
-<tr><td>Claude (Anthropic)</td><td>Dựng khung trang, tra cứu mã chứng chỉ và sân chơi, rút ý chính từ giáo trình</td><td>Đối chiếu từng ý với giáo trình (mục, trang) và trang chính thức của tổ chức cấp chứng chỉ</td></tr></table></section>
-</main><footer>Hồ sơ điện tử cá nhân · Học phần Nhập môn Công nghệ Thông tin · Trường Đại học Lạc Hồng · 12/2026</footer></body></html>
+<section id="gioi-thieu">
+  <div class="kicker">Giới thiệu</div>
+  <p class="lead">Tôi muốn trở thành người <em>xây ứng dụng web có AI bên trong</em>, và hiểu đủ sâu để biết khi nào AI đang sai.</p>
+  <p>Tôi là sinh viên năm nhất ngành Công nghệ Thông tin, nhóm trưởng của nhóm Chạm Cỏ trong học phần Nhập môn CNTT. Mục tiêu khi tốt nghiệp của tôi là vị trí <b>Junior Full-stack Developer</b> làm ứng dụng web có tích hợp mô hình ngôn ngữ lớn. Trong đồ án nhóm, tôi phụ trách chính phần giao diện và logic của chatbot "Trợ lý Tân sinh viên CNTT".</p>
+  <p>Ngoại ngữ chính của tôi là <b>tiếng Trung</b>, mục tiêu HSK 6. Tiếng Anh với tôi là công cụ để đọc tài liệu kỹ thuật, viết README và báo cáo; tôi đặt mốc TOEIC 500 vào năm 4.</p>
+  <div class="facts">
+    <div class="fact"><b>Trụ cột năng lực</b>Phát triển phần mềm tích hợp AI và web</div>
+    <div class="fact"><b>Mục tiêu năm 4</b>Junior Full-stack Developer, ứng dụng web có LLM</div>
+    <div class="fact"><b>Ngoại ngữ</b>Tiếng Trung đến HSK 6; tiếng Anh chuyên ngành, TOEIC ≥ 500</div>
+    <div class="fact"><b>Vai trò trong đồ án</b>Nhóm trưởng; giao diện và logic chatbot</div>
+  </div>
+</section>
+
+<section id="noi-dung">
+  <div class="kicker">Nội dung học phần</div>
+  <h2>9 chương theo cách tôi hiểu</h2>
+  <p>Tôi không chép lại mục lục. Với mỗi chương, tôi giữ lại vài ý mà tôi thấy dùng được cho hướng đi của mình, ghi mục và trang trong giáo trình để tự kiểm tra lại, rồi viết một đoạn "Với tôi" về việc tôi làm hoặc sẽ làm. Bản đồ dưới đây là câu tôi rút ra từ mỗi chương.</p>
+  <div class="map">
+    <a href="#c1"><span class="n">Chương 1</span>Chứng chỉ có thể học ngay tại Khoa, không cần đi xa.</a>
+    <a href="#c2"><span class="n">Chương 2</span>Dùng AI từ năm nhất, nhưng nền tảng mới là thứ giúp mình kiểm soát AI.</a>
+    <a href="#c3"><span class="n">Chương 3</span>Bằng cấp mở cửa, năng lực thật mới quyết định mức lương sau 3–4 năm.</a>
+    <a href="#c4"><span class="n">Chương 4</span>3 tín chỉ là khoảng 150 giờ, phần lớn do mình tự xếp lịch.</a>
+    <a href="#c5"><span class="n">Chương 5</span>Prompt tốt là prompt có đủ ngữ cảnh, không phải prompt dài.</a>
+    <a href="#c6"><span class="n">Chương 6</span>Tự kiểm tra nhớ lâu hơn đọc lại.</a>
+    <a href="#c7"><span class="n">Chương 7</span>Đưa nguồn vào giúp giảm ảo giác, không xóa được ảo giác.</a>
+    <a href="#c8"><span class="n">Chương 8</span>Không hiểu dòng mã nào thì không nộp dòng đó.</a>
+    <a href="#c9"><span class="n">Chương 9</span>Mục tiêu phải đếm được thì mới theo dõi được.</a>
+  </div>
+
+  <article class="ch" id="c1"><div class="num">1</div><div>
+    <h3>Trường, Khoa và ngành Công nghệ Thông tin</h3>
+    <ul>
+      <li>Trường Đại học Lạc Hồng thành lập năm 1997, là trường đại học đầu tiên của Đồng Nai; Khoa CNTT ở dãy nhà B, Cơ sở 1. <span class="src">(mục 1.1.1–1.1.2, tr. 9)</span></li>
+      <li>Ngay trong Khoa có ba trung tâm gắn với doanh nghiệp: Build-IT, Oracle Academy và Cisco Networking Academy. <span class="src">(mục 1.1.2, tr. 9–10)</span></li>
+      <li>Những kênh tôi cần theo dõi: email @lhu.edu.vn, learn.lhu.edu.vn, cổng thông tin sinh viên và cố vấn học tập. <span class="src">(mục 1.3.1, tr. 12)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> chứng chỉ Oracle Database SQL (1Z0-071) ở năm 2 tôi sẽ học qua Oracle Academy của Khoa. Câu hỏi về chuẩn đầu ra ngoại ngữ tôi sẽ gửi Khoa bằng email trường ngay trong năm 1.</div>
+  </div></article>
+
+  <article class="ch" id="c2"><div class="num">2</div><div>
+    <h3>Chương trình đào tạo theo chuẩn ABET</h3>
+    <ul>
+      <li>ABET kiểm định từng chương trình chứ không kiểm định cả trường; ngày 18/10/2023 hai chương trình của Trường được công nhận 6 năm. <span class="src">(mục 1.1.3, tr. 10)</span></li>
+      <li>Ngành có 5 chuẩn đầu ra (PLO). Mỗi bài đánh giá trong học phần đo một chỉ số PI, và PI gom lại thành PLO của cả khóa. <span class="src">(mục 2.3.1–2.3.3, tr. 17–18)</span></li>
+      <li>Khoa theo định hướng AI-First: việc của kỹ sư chuyển từ gõ từng dòng lệnh sang phân tích, thiết kế, giao việc cho AI và kiểm chứng; không vững nền tảng thì không đánh giá được mã AI viết. <span class="src">(mục 2.5.1, tr. 19)</span></li>
+      <li>Trụ cột "phát triển phần mềm tích hợp AI" gồm kiến trúc phần mềm, phát triển web và di động, tích hợp tác tử AI. <span class="src">(mục 2.5.2, tr. 20)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> tôi chọn trụ cột này. Giáo trình cũng khuyên năm nhất chưa cần chốt hướng, nên tôi coi đây là hướng ưu tiên và sẽ xem lại vào cuối năm 1. Vì ý "không vững nền tảng thì không kiểm soát được AI", năm 1 và năm 2 trong PLP của tôi dành chủ yếu cho lập trình và cơ sở dữ liệu.</div>
+  </div></article>
+
+  <article class="ch" id="c3"><div class="num">3</div><div>
+    <h3>Nghề nghiệp và thị trường lao động</h3>
+    <ul>
+      <li>Lập trình viên full-stack làm cả front-end lẫn back-end, tức là cần cả hai nhóm kỹ năng. <span class="src">(mục 3.1.2, tr. 23)</span></li>
+      <li>Theo báo cáo lương ITviec 2025–2026, lương trung vị Full-stack Developer dưới 1 năm kinh nghiệm là 10,1 triệu đồng/tháng, 3–4 năm là 34,5 triệu đồng/tháng. Trung vị chỉ là điểm giữa, không phải mức chắc chắn nhận được. <span class="src">(Bảng 3.5, tr. 25)</span></li>
+      <li>Nhóm phần mềm thường làm theo Scrum: sprint tối đa một tháng, có Planning, Daily Scrum 15 phút, Review và Retrospective. <span class="src">(mục 3.2.1, tr. 24)</span></li>
+      <li>GitHub là hồ sơ năng lực: README giới thiệu, kho có hướng dẫn chạy, commit đều đặn. <span class="src">(mục 3.4.1, tr. 26)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> khoảng cách giữa hai con số lương cho thấy thứ được trả tiền là năng lực sau vài năm làm thật. Vì vậy PLP của tôi có dự án ở mọi năm, và kho GitHub của đồ án nhóm là mục đầu tiên trong hồ sơ của tôi. Đồ án nhóm cũng chạy theo Scrum thu gọn: bốn sprint 2 ngày.</div>
+  </div></article>
+
+  <article class="ch" id="c4"><div class="num">4</div><div>
+    <h3>Học đại học và làm nghề chuyên nghiệp</h3>
+    <ul>
+      <li>Một tín chỉ bằng 50 giờ học tập định mức, nên học phần 3 tín chỉ cần khoảng 150 giờ, phần lớn là tự học. Từ 07/07/2026, Thông tư 56/2026/TT-BGDĐT thay Thông tư 08/2021. <span class="src">(mục 4.1.1, tr. 30)</span></li>
+      <li>Đọc tài liệu kỹ thuật theo thứ tự: lướt cấu trúc, đặt câu hỏi, đọc kỹ và chạy thử ví dụ, rồi tự tóm tắt; có thể ghi chép theo kiểu Cornell. <span class="src">(mục 4.1.2, tr. 31)</span></li>
+      <li>Chia khối thời gian: đặt lịch cố định cho từng loại việc trong tuần như một buổi học trên lớp. <span class="src">(mục 4.1.3, tr. 31)</span></li>
+      <li>Mã AI sinh ra không tự động sạch; người quyết định và chịu trách nhiệm vẫn là mình. <span class="src">(mục 4.3.3, tr. 33)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> tiếng Trung và chứng chỉ là kiểu việc "quan trọng nhưng chưa khẩn cấp", rất dễ bị đẩy lùi, nên tôi giữ cho chúng những khối giờ cố định mỗi tuần. Với mã do AI gợi ý, từ nay tôi rà theo ba câu hỏi của mục 4.3.3: tên có rõ không, hàm có làm một việc không, có lặp mã không.</div>
+  </div></article>
+
+  <article class="ch" id="c5"><div class="num">5</div><div>
+    <h3>AI tạo sinh và kỹ thuật viết prompt</h3>
+    <ul>
+      <li>Mô hình ngôn ngữ lớn sinh văn bản theo xác suất, nên câu trả lời trôi chảy vẫn có thể sai. <span class="src">(mục 5.1.1, tr. 38)</span></li>
+      <li>Prompt 5 thành phần: vai trò, bối cảnh, nhiệm vụ, ràng buộc, định dạng. <span class="src">(mục 5.3.2, tr. 42)</span></li>
+      <li>Năm lỗi hay gặp: hỏi quá chung chung, thiếu ngữ cảnh, nhiều yêu cầu lẫn lộn, không nêu định dạng, tin ngay kết quả. <span class="src">(Bảng 5.4, tr. 43)</span></li>
+      <li>Dùng AI như gia sư hỏi gợi mở, không để AI làm thay. <span class="src">(mục 5.4.4, tr. 44)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> prompt hệ thống của chatbot nhóm được viết đúng 5 thành phần (mục 3.4 của báo cáo nhóm). Từ nay, khi nhờ AI xem lỗi, tôi dán đủ đoạn mã, thông báo lỗi và điều đã thử, đúng cách sửa lỗi "thiếu ngữ cảnh".</div>
+  </div></article>
+
+  <article class="ch" id="c6"><div class="num">6</div><div>
+    <h3>Đọc, tóm tắt và ghi nhớ với AI</h3>
+    <ul>
+      <li>Bản tóm tắt có thể bỏ sót, đổi nghĩa hoặc thêm ý không có trong bản gốc. Cách kiểm tra nhanh: bắt AI trích câu gốc cho từng ý; ý nào không trích được là ý đáng nghi. <span class="src">(mục 6.1.3, tr. 49)</span></li>
+      <li>Flashcard và ôn tập ngắt quãng (ví dụ Anki): thẻ nhớ kém sẽ quay lại sớm hơn. Phải đọc lại từng thẻ trước khi nhập, vì thẻ sai sẽ bị ôn đi ôn lại. <span class="src">(mục 6.3.3, tr. 50)</span></li>
+      <li>Prompt nào cho kết quả tốt thì lưu lại thành thư viện prompt bước đầu. <span class="src">(mục 6.4.3, tr. 51)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> tôi sẽ học từ vựng HSK theo đúng cách này: nhờ AI lập thẻ từ bài học, tự sửa từng thẻ, rồi ôn bằng Anki; thêm một bộ thẻ riêng cho thuật ngữ lập trình tiếng Anh. Câu kiểm tra "trích câu gốc cho từng ý" cũng chính là quy tắc chatbot của nhóm phải tuân theo.</div>
+  </div></article>
+
+  <article class="ch" id="c7"><div class="num">7</div><div>
+    <h3>Dịch thuật, kiểm chứng và liêm chính</h3>
+    <ul>
+      <li>Bản dịch là cầu nối để học thuật ngữ, còn đích đến là đọc được tài liệu gốc; dịch ngược là một cách kiểm tra nhanh. <span class="src">(mục 7.1.1–7.1.3, tr. 55–56)</span></li>
+      <li>Kiểm chứng 4 bước: tách nhận định, tìm nguồn gốc, đối chiếu chéo, ghi nhận hoặc bỏ. <span class="src">(mục 7.4.2, tr. 58)</span></li>
+      <li>Đưa tài liệu nguồn vào và buộc AI chỉ trả lời từ đó là nền tảng của kỹ thuật RAG. Cách này giảm ảo giác chứ không loại bỏ hoàn toàn. <span class="src">(mục 7.4.3, tr. 58)</span></li>
+      <li>Dùng AI thì khai báo: công cụ, dùng vào việc gì, phần nào, kiểm tra lại ra sao. <span class="src">(mục 7.5.2, tr. 59)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> mục 7.4.3 là ý tưởng của cả sản phẩm nhóm, và chữ "giảm, không loại bỏ" giải thích đúng kết quả kiểm thử: bản v2 hết trả lời sai nhưng vẫn bỏ sót 3/6 câu ở bộ kiểm tra độc lập. Trang này có phần khai báo AI theo mẫu 7.5.2 ở cuối.</div>
+  </div></article>
+
+  <article class="ch" id="c8"><div class="num">8</div><div>
+    <h3>AI hỗ trợ lập trình</h3>
+    <ul>
+      <li>Vibe coding có kiểm soát: hiểu bài toán trước, prompt có ngữ cảnh, đọc từng dòng mã AI sinh, chạy thử cả trường hợp biên, không hiểu thì không nộp. <span class="src">(mục 8.2.1, tr. 64)</span></li>
+      <li>Nhờ AI "chỉ ra dòng lỗi và giải thích" thay vì "sửa giúp tôi" để tự học được lỗi đó. <span class="src">(mục 8.2.2, tr. 64–65)</span></li>
+      <li>GitHub Copilot, Google Antigravity: công cụ càng tự động thì người dùng càng cần nền tảng để giám sát. <span class="src">(mục 8.2.4, tr. 65)</span></li>
+      <li>Không dán khóa API, mật khẩu vào prompt; kiểm tra thư viện AI đề xuất có thật; ứng dụng dùng LLM có rủi ro riêng như chèn lệnh (OWASP). <span class="src">(mục 8.2.5, tr. 65–66)</span></li>
+      <li>Thư viện prompt cá nhân, mỗi mục gồm tên, mục đích, prompt, kỹ thuật, kết quả thử và lưu ý. <span class="src">(Bảng 8.3, tr. 67)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> đây là chương gần nghề tôi chọn nhất. Chatbot của nhóm có bộ lọc chặn câu chèn lệnh, đúng rủi ro mục 8.2.5 nhắc tới. GitHub Copilot (GH-300) nằm trong PLP năm 2 của tôi, và tôi sẽ lưu thư viện prompt dạng Markdown trên GitHub theo cấu trúc Bảng 8.3.</div>
+  </div></article>
+
+  <article class="ch" id="c9"><div class="num">9</div><div>
+    <h3>Kế hoạch phát triển cá nhân và đồ án</h3>
+    <ul>
+      <li>Mục tiêu tốt phải cụ thể, đo được, có thời hạn; ví dụ chuẩn đầu ra tiếng Anh TOEIC từ 400 trước học kỳ 6. <span class="src">(mục 9.2.1, tr. 71–72)</span></li>
+      <li>Bài thuyết trình đồ án 10–15 phút: mở đầu, giải pháp, demo, kết quả và bài học, phân công và kết luận; cần có video demo dự phòng. <span class="src">(mục 9.3.1, tr. 73)</span></li>
+      <li>Đồ án chiếm 40% điểm học phần, chấm theo 4 tiêu chí. <span class="src">(mục 9.4.2, tr. 74)</span></li>
+    </ul>
+    <div class="mine"><b>Với tôi:</b> các mốc năm 1–2 trong PLP của tôi bám theo Bảng 9.2 nhưng tự đặt mức: GPA ≥ 3,0 rồi ≥ 3,2; hai dự án web full-stack trước hết năm 2; vào câu lạc bộ học thuật từ học kỳ 1. Mốc TOEIC 500 của tôi ở năm 4, nên tôi phải hỏi Khoa ngay năm 1 về hạn nộp chứng chỉ; nếu hạn là học kỳ 6 thì tôi dời TOEIC lên năm 3.</div>
+  </div></article>
+</section>
+
+<section id="do-an">
+  <div class="kicker">Đồ án nhóm Chạm Cỏ</div>
+  <h2>Trợ lý Tân sinh viên CNTT: phần việc của tôi</h2>
+  <p>Chatbot hỏi đáp cho tân sinh viên, chỉ trả lời từ giáo trình Nhập môn CNTT, câu trả lời nào cũng kèm mục và trang; câu nào giáo trình không có thì trả lời "Tài liệu không đề cập". Bản mô phỏng là trang web tĩnh, cố ý chưa gọi mô hình AI để kiểm thử chính xác bước truy xuất và bước quyết định có đủ căn cứ để trả lời hay không.</p>
+  <div class="stats">
+    <div class="stat"><b>28</b><span>đoạn tri thức, mỗi đoạn có mục và trang</span></div>
+    <div class="stat"><b>40</b><span>câu kiểm thử: 30 câu chính, 10 câu độc lập</span></div>
+    <div class="stat"><b>5 → 0</b><span>câu trả lời sai trên bộ chính, từ v1 sang v2</span></div>
+    <div class="stat"><b>70%</b><span>đúng trên bộ độc lập, mục tiêu 90% chưa đạt</span></div>
+  </div>
+  <div class="roles">
+    <div class="role"><h3>Tôi làm chính</h3><ul>
+      <li>Giao diện và logic chatbot, bản v1 và v2 (index.html)</li>
+      <li>Điều phối nhóm với vai trò nhóm trưởng trong 4 sprint, 02–10/12/2026</li>
+    </ul></div>
+    <div class="role"><h3>Tôi rà soát</h3><ul>
+      <li>Tổng hợp nội dung Chương 1–4 (Quang làm chính)</li>
+      <li>Bộ 40 câu kiểm thử và chấm kết quả (Thư làm chính)</li>
+      <li>Triển khai site, quản lý kho mã (Nhật làm chính)</li>
+      <li>Kế hoạch, tiến độ, nhật ký đóng góp (Quang làm chính)</li>
+    </ul></div>
+  </div>
+  <h3 style="font-size:19px;margin:22px 0 8px">Từ v1 sang v2</h3>
+  <p>v1 chọn đoạn tri thức có điểm khớp từ khóa cao nhất và trả lời nếu điểm ≥ 2,5. Cách này trả lời đủ 20/20 câu có trong giáo trình nhưng "trả lời đại" 5/10 câu bẫy: hỏi điểm chuẩn thì trả về đoạn nói về ABET vì trùng chữ "chuẩn". v2 thêm hai điều kiện: bỏ các từ chung như "khoa", "trường", "năm nay" khỏi việc chấm điểm, và câu hỏi phải khớp ít nhất một nửa số từ khóa.</p>
+  <table>
+    <tr><th>Chỉ số</th><th class="c">Bộ chính v1</th><th class="c">Bộ chính v2</th><th class="c">Độc lập v1</th><th class="c">Độc lập v2</th></tr>
+    <tr><td>Câu trong tài liệu trả lời đúng, có nguồn</td><td class="c">20/20</td><td class="c">20/20</td><td class="c">5/6</td><td class="c">3/6</td></tr>
+    <tr><td>Câu bẫy từ chối đúng</td><td class="c">5/10</td><td class="c">10/10</td><td class="c">2/4</td><td class="c">4/4</td></tr>
+    <tr><td>Trả lời sai, gán nguồn sai</td><td class="c">5</td><td class="c">0</td><td class="c">2</td><td class="c">0</td></tr>
+    <tr><td>Bỏ sót</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="c">3</td></tr>
+  </table>
+  <p class="note" style="margin-top:8px">Số liệu từ Bảng 3.2 của báo cáo nhóm; chi tiết từng câu ở Phụ lục C.</p>
+  <div class="links">
+    <a href="https://touchglass.netlify.app">Demo trực tuyến</a>
+    <a href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt">Kho mã GitHub</a>
+    <a class="alt" href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt/blob/main/docs/Video-demo.mp4">Video demo</a>
+    <a class="alt" href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt/blob/main/docs/Bao-cao-do-an.pdf">Báo cáo nhóm (PDF)</a>
+  </div>
+</section>
+
+<section id="plp">
+  <div class="kicker">Lộ trình học tập 4 năm</div>
+  <h2>PLP của tôi, 2026–2030</h2>
+  <p>Mỗi năm có mục tiêu học tập, chứng chỉ chuyên môn kèm mã, mốc ngoại ngữ, sân chơi ngoại khóa và chuẩn đầu ra (PLO) mà năm đó rèn luyện.</p>
+  <div class="years">
+    <div class="yr"><h3>Năm 1</h3><div class="t">2026–2027 · Nền tảng lập trình và web</div><dl>
+      <dt>Học tập</dt><dd>GPA ≥ 3,0/4; Nhập môn lập trình đạt B+ trở lên; đưa chatbot đồ án lên web công khai</dd>
+      <dt>Chứng chỉ</dt><dd>PCEP-30-03 (học kỳ 2); GitHub Foundations GH-900 (hè)</dd>
+      <dt>Ngoại ngữ</dt><dd>HSK 2; tiếng Anh chuyên ngành: đọc tài liệu lập trình</dd>
+      <dt>Ngoại khóa</dt><dd>Một câu lạc bộ học thuật từ học kỳ 1; dự thi ICProjects của Khoa</dd></dl><span class="plo">PLO1, PLO3</span></div>
+    <div class="yr"><h3>Năm 2</h3><div class="t">2027–2028 · Full-stack và cơ sở dữ liệu</div><dl>
+      <dt>Học tập</dt><dd>GPA ≥ 3,2; Cơ sở dữ liệu, Lập trình web đạt A; 2 dự án React + REST API có README</dd>
+      <dt>Chứng chỉ</dt><dd>Oracle Database SQL 1Z0-071; Azure AI Fundamentals AI-901; GitHub Copilot GH-300</dd>
+      <dt>Ngoại ngữ</dt><dd>HSK 3 kèm thi nói; đọc tài liệu React/Node bản gốc 2 trang mỗi tuần</dd>
+      <dt>Ngoại khóa</dt><dd>Oracle Academy tại Khoa; Olympic Tin học / OlpAI sinh viên; 1 hackathon</dd></dl><span class="plo">PLO1, PLO2</span></div>
+    <div class="yr"><h3>Năm 3</h3><div class="t">2028–2029 · Tích hợp AI vào sản phẩm</div><dl>
+      <dt>Học tập</dt><dd>Chuyên ngành phần mềm; đồ án chuyên ngành có tích hợp LLM; thực tập Intern web/AI</dd>
+      <dt>Chứng chỉ</dt><dd>AWS Developer – Associate DVA-C03; AWS AI Practitioner AIF-C01</dd>
+      <dt>Ngoại ngữ</dt><dd>HSK 4 rồi HSK 5; đọc tài liệu AWS/LLM bằng tiếng Anh</dd>
+      <dt>Ngoại khóa</dt><dd>Đề tài NCKH về RAG dự Giải thưởng KH&amp;CN dành cho sinh viên; Build-IT</dd></dl><span class="plo">PLO2, PLO4, PLO5</span></div>
+    <div class="yr"><h3>Năm 4</h3><div class="t">2029–2030 · Sẵn sàng đi làm</div><dl>
+      <dt>Học tập</dt><dd>Khóa luận: hệ thống hỏi đáp RAG cho Khoa; portfolio GitHub và site cá nhân; phỏng vấn ≥ 5 công ty</dd>
+      <dt>Chứng chỉ</dt><dd>Tùy chọn: AWS Generative AI Developer – Professional AIP-C01</dd>
+      <dt>Ngoại ngữ</dt><dd>HSK 6; TOEIC ≥ 500</dd>
+      <dt>Ngoại khóa</dt><dd>Khóa luận đạt chuẩn đầu ra SO1–SO5</dd></dl><span class="plo">PLO3, PLO5</span></div>
+  </div>
+  <p><b>Hai điều tôi phải lưu ý.</b> HSK 3.0 áp dụng từ 13/12/2026 nên tôi ôn theo giáo trình HSK 3.0; miền Nam ít điểm thi nên phải đăng ký sớm. TOEIC 500 ở năm 4 vượt mức 400 của chuẩn đầu ra, nhưng giáo trình gợi ý đạt trước học kỳ 6, nên năm 1 tôi sẽ hỏi Khoa về hạn nộp và về việc HSK có được tính hay không.</p>
+  <p class="note">Mã chứng chỉ tra trên trang chính thức ngày 09/12/2026. Cuối mỗi học kỳ tôi đối chiếu tiến độ và cập nhật lộ trình; bản đầy đủ nằm trong <a href="https://github.com/LiuGuanYi36/tro-ly-tan-sinh-vien-cntt/blob/main/plp/PLP-vu-duc-thanh.md">kho mã</a> và mục 2.4 của báo cáo nhóm.</p>
+</section>
+
+<section id="nhin-lai">
+  <div class="kicker">Nhìn lại</div>
+  <h2>Ba điều tôi rút ra sau đồ án</h2>
+  <ol class="lessons">
+    <li><b>Con số đẹp chưa chắc là con số thật.</b> v2 đạt 100% trên bộ chính, nhưng nhóm đã chỉnh v2 dựa trên chính bộ câu đó. Con số đáng tin là 70% trên bộ kiểm tra độc lập, bộ câu nhóm viết sau và chưa dùng khi chỉnh.</li>
+    <li><b>Nói "chưa có thông tin" an toàn hơn đưa thông tin sai.</b> Với tân sinh viên, một câu trả lời sai mà có nguồn hẳn hoi nguy hiểm hơn một câu từ chối. Vì thế nhóm chọn v2 dù v2 bỏ sót nhiều hơn.</li>
+    <li><b>Bước tiếp theo là RAG thật.</b> Giới hạn của v2 nằm ở truy xuất theo từ khóa. Thay bằng truy xuất ngữ nghĩa và gọi mô hình qua API, giữ nguyên ngưỡng và quy tắc trích nguồn, cũng chính là hướng khóa luận năm 4 trong PLP của tôi.</li>
+  </ol>
+</section>
+
+<section id="ai">
+  <div class="kicker">Liêm chính</div>
+  <h2>Khai báo sử dụng AI</h2>
+  <table>
+    <tr><th style="width:18%">Công cụ</th><th>Dùng vào việc</th><th style="width:20%">Phần</th><th>Cách kiểm tra lại</th></tr>
+    <tr><td>Claude (Anthropic)</td><td>Soạn câu chữ và dựng giao diện trang theo định hướng của tôi; rút ý từ giáo trình; tra mã chứng chỉ và sân chơi</td><td>Toàn bộ trang</td><td>Đối chiếu từng ý với giáo trình theo mục, trang ghi bên cạnh; đối chiếu mã chứng chỉ với trang chính thức của đơn vị cấp; tôi đọc lại và chỉnh trước khi đăng</td></tr>
+  </table>
+  <p class="note" style="margin-top:8px">Theo mẫu khai báo ở mục 7.5.2 của giáo trình. Tôi chịu trách nhiệm về toàn bộ nội dung trên trang.</p>
+</section>
+
+<footer>Vũ Đức Thanh · MSSV 126001134 · Lớp 26CT112 · Nhóm Chạm Cỏ · Hồ sơ điện tử học phần Nhập môn Công nghệ Thông tin (111106) · Khoa Công nghệ Thông tin – Trường Đại học Lạc Hồng · 12/2026 · <a href="index.html">Thành viên khác</a></footer>
+</main>
+</div>
+</body>
+</html>
